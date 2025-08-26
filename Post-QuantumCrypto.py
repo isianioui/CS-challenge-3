@@ -1,4 +1,3 @@
-
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
@@ -48,7 +47,7 @@ def simulate_post_quantum_password_exchange():
     print("=== Challenge 3: Post-Quantum Password Exchange ===\n")
     
     # Original password to be transmitted securely
-    original_password = "mySecret123!"
+    original_password = "isisnioui doha"
     print(f"📝 Original password: '{original_password}'")
     print("-" * 50)
     
